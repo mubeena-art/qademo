@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [E2E Automation Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Complete Test Flow(failed)">
+    <classes>
+      <class name="Test.pkg.checkouttest">
+        <methods>
+          <include name="browser_launch"/>
+          <include name="teardown"/>
+          <include name="testCheckoutDataDriven" invocation-numbers="0 1 2 3 4"/>
+        </methods>
+      </class> <!-- Test.pkg.checkouttest -->
+    </classes>
+  </test> <!-- Complete Test Flow(failed) -->
+</suite> <!-- Failed suite [E2E Automation Suite] -->

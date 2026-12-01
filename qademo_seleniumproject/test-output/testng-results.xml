@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-01T15:02:18 IST" name="E2E Automation Suite" finished-at="2026-12-01T15:04:45 IST" duration-ms="146453">
+    <groups>
+    </groups>
+    <test started-at="2026-12-01T15:02:18 IST" name="Complete Test Flow" finished-at="2026-12-01T15:04:45 IST" duration-ms="146453">
+      <class name="Test.pkg.producttest">
+        <test-method signature="testAllProductsAuditAndCartFlow()[pri:0, instance:Test.pkg.producttest@710f4dc7]" started-at="2026-12-01T15:02:34 IST" name="testAllProductsAuditAndCartFlow" finished-at="2026-12-01T15:04:03 IST" duration-ms="88648" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAllProductsAuditAndCartFlow -->
+      </class> <!-- Test.pkg.producttest -->
+      <class name="Test.pkg.checkouttest">
+        <test-method signature="testCheckoutDataDriven(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:Test.pkg.checkouttest@65e98b1c]" started-at="2026-12-01T15:04:07 IST" name="testCheckoutDataDriven" data-provider="checkoutData" finished-at="2026-12-01T15:04:15 IST" duration-ms="7971" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Rahul]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Pattom, Trivandrum]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[12345]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA['11/28]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[321]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[Rahul Nair]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutDataDriven -->
+        <test-method signature="testCheckoutDataDriven(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:Test.pkg.checkouttest@65e98b1c]" started-at="2026-12-01T15:04:15 IST" name="testCheckoutDataDriven" data-provider="checkoutData" finished-at="2026-12-01T15:04:23 IST" duration-ms="7966" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Arjun]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Das]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[East Fort, Thrissur]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[09/27]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[12]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[Arjun Das]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutDataDriven -->
+        <test-method signature="testCheckoutDataDriven(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:Test.pkg.checkouttest@65e98b1c]" started-at="2026-12-01T15:04:23 IST" name="testCheckoutDataDriven" data-provider="checkoutData" finished-at="2026-12-01T15:04:31 IST" duration-ms="7974" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Minnu]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Thomas]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Kakkanad, Kochi]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[4.24242E+15]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA['05/29]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[Minnu Thomas]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutDataDriven -->
+        <test-method signature="testCheckoutDataDriven(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:Test.pkg.checkouttest@65e98b1c]" started-at="2026-12-01T15:04:31 IST" name="testCheckoutDataDriven" data-provider="checkoutData" finished-at="2026-12-01T15:04:39 IST" duration-ms="8049" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sumesh]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[sasi]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Kochi, Kerala]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[4242 4242 4242 4242]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA['12/28]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[123]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[sumeshsasi]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckoutDataDriven -->
+        <test-method is-config="true" signature="logoutAfterAllCheckouts()[pri:0, instance:Test.pkg.checkouttest@65e98b1c]" started-at="2026-12-01T15:04:39 IST" name="logoutAfterAllCheckouts" finished-at="2026-12-01T15:04:45 IST" duration-ms="5729" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutAfterAllCheckouts -->
+      </class> <!-- Test.pkg.checkouttest -->
+      <class name="Test.pkg.CartTest">
+        <test-method signature="testProceedToCheckout()[pri:0, instance:Test.pkg.CartTest@1ff4931d]" started-at="2026-12-01T15:04:03 IST" name="testProceedToCheckout" finished-at="2026-12-01T15:04:07 IST" duration-ms="4143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProceedToCheckout -->
+      </class> <!-- Test.pkg.CartTest -->
+      <class name="Test.pkg.LoginTest">
+        <test-method is-config="true" signature="browser_launch()[pri:0, instance:Test.pkg.LoginTest@2a5c8d3f]" started-at="2026-12-01T15:02:16 IST" name="browser_launch" finished-at="2026-12-01T15:02:18 IST" duration-ms="2781" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browser_launch -->
+        <test-method signature="testLogin(java.lang.String,java.lang.String)[pri:0, instance:Test.pkg.LoginTest@2a5c8d3f]" started-at="2026-12-01T15:02:20 IST" name="testLogin" data-provider="loginDataProvider" finished-at="2026-12-01T15:02:25 IST" duration-ms="5551" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Anju]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[anju12345]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogin -->
+        <test-method signature="testLogin(java.lang.String,java.lang.String)[pri:0, instance:Test.pkg.LoginTest@2a5c8d3f]" started-at="2026-12-01T15:02:25 IST" name="testLogin" data-provider="loginDataProvider" finished-at="2026-12-01T15:02:30 IST" duration-ms="4466" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[minnu]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[minnu234]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogin -->
+        <test-method signature="testLogin(java.lang.String,java.lang.String)[pri:0, instance:Test.pkg.LoginTest@2a5c8d3f]" started-at="2026-12-01T15:02:30 IST" name="testLogin" data-provider="loginDataProvider" finished-at="2026-12-01T15:02:34 IST" duration-ms="4412" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[mubeena]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Mubee123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogin -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Test.pkg.LoginTest@2a5c8d3f]" started-at="2026-12-01T15:04:45 IST" name="teardown" finished-at="2026-12-01T15:04:45 IST" duration-ms="532" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- Test.pkg.LoginTest -->
+    </test> <!-- Complete Test Flow -->
+  </suite> <!-- E2E Automation Suite -->
+</testng-results>
