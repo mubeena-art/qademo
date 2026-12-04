@@ -12,7 +12,6 @@ public class Excelutil {
         FileInputStream fis = new FileInputStream(filepath);
         XSSFWorkbook workbook = new XSSFWorkbook(fis);
 
-        // Reads the first sheet directly regardless of sheet name
         XSSFSheet sheet = workbook.getSheetAt(0);
 
         int rows = sheet.getLastRowNum();

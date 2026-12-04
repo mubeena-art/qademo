@@ -2,18 +2,18 @@
 <testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-01T15:02:18 IST" name="E2E Automation Suite" finished-at="2026-12-01T15:04:45 IST" duration-ms="146453">
+  <suite started-at="2026-12-03T20:07:20 IST" name="E2E Automation Suite" finished-at="2026-12-03T20:09:38 IST" duration-ms="138029">
     <groups>
     </groups>
-    <test started-at="2026-12-01T15:02:18 IST" name="Complete Test Flow" finished-at="2026-12-01T15:04:45 IST" duration-ms="146453">
+    <test started-at="2026-12-03T20:07:20 IST" name="Complete Test Flow" finished-at="2026-12-03T20:09:38 IST" duration-ms="138029">
       <class name="Test.pkg.producttest">
-        <test-method signature="testAllProductsAuditAndCartFlow()[pri:0, instance:Test.pkg.producttest@710f4dc7]" started-at="2026-12-01T15:02:34 IST" name="testAllProductsAuditAndCartFlow" finished-at="2026-12-01T15:04:03 IST" duration-ms="88648" status="PASS">
+        <test-method signature="testAllProductsAuditAndCartFlow()[pri:0, instance:Test.pkg.producttest@710f4dc7]" started-at="2026-12-03T20:07:35 IST" name="testAllProductsAuditAndCartFlow" finished-at="2026-12-03T20:08:56 IST" duration-ms="81108" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testAllProductsAuditAndCartFlow -->
       </class> <!-- Test.pkg.producttest -->
       <class name="Test.pkg.checkouttest">
-        <test-method signature="testCheckoutDataDriven(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:Test.pkg.checkouttest@65e98b1c]" started-at="2026-12-01T15:04:07 IST" name="testCheckoutDataDriven" data-provider="checkoutData" finished-at="2026-12-01T15:04:15 IST" duration-ms="7971" status="PASS">
+        <test-method signature="testCheckoutDataDriven(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:Test.pkg.checkouttest@65e98b1c]" started-at="2026-12-03T20:09:01 IST" name="testCheckoutDataDriven" data-provider="checkoutData" finished-at="2026-12-03T20:09:09 IST" duration-ms="7940" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -54,7 +54,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCheckoutDataDriven -->
-        <test-method signature="testCheckoutDataDriven(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:Test.pkg.checkouttest@65e98b1c]" started-at="2026-12-01T15:04:15 IST" name="testCheckoutDataDriven" data-provider="checkoutData" finished-at="2026-12-01T15:04:23 IST" duration-ms="7966" status="PASS">
+        <test-method signature="testCheckoutDataDriven(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:Test.pkg.checkouttest@65e98b1c]" started-at="2026-12-03T20:09:09 IST" name="testCheckoutDataDriven" data-provider="checkoutData" finished-at="2026-12-03T20:09:17 IST" duration-ms="7910" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -95,7 +95,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCheckoutDataDriven -->
-        <test-method signature="testCheckoutDataDriven(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:Test.pkg.checkouttest@65e98b1c]" started-at="2026-12-01T15:04:23 IST" name="testCheckoutDataDriven" data-provider="checkoutData" finished-at="2026-12-01T15:04:31 IST" duration-ms="7974" status="PASS">
+        <test-method signature="testCheckoutDataDriven(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:Test.pkg.checkouttest@65e98b1c]" started-at="2026-12-03T20:09:17 IST" name="testCheckoutDataDriven" data-provider="checkoutData" finished-at="2026-12-03T20:09:25 IST" duration-ms="7967" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -136,7 +136,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCheckoutDataDriven -->
-        <test-method signature="testCheckoutDataDriven(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:Test.pkg.checkouttest@65e98b1c]" started-at="2026-12-01T15:04:31 IST" name="testCheckoutDataDriven" data-provider="checkoutData" finished-at="2026-12-01T15:04:39 IST" duration-ms="8049" status="PASS">
+        <test-method signature="testCheckoutDataDriven(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:Test.pkg.checkouttest@65e98b1c]" started-at="2026-12-03T20:09:25 IST" name="testCheckoutDataDriven" data-provider="checkoutData" finished-at="2026-12-03T20:09:32 IST" duration-ms="7930" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -177,23 +177,23 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCheckoutDataDriven -->
-        <test-method is-config="true" signature="logoutAfterAllCheckouts()[pri:0, instance:Test.pkg.checkouttest@65e98b1c]" started-at="2026-12-01T15:04:39 IST" name="logoutAfterAllCheckouts" finished-at="2026-12-01T15:04:45 IST" duration-ms="5729" status="PASS">
+        <test-method is-config="true" signature="logoutAfterAllCheckouts()[pri:0, instance:Test.pkg.checkouttest@65e98b1c]" started-at="2026-12-03T20:09:32 IST" name="logoutAfterAllCheckouts" finished-at="2026-12-03T20:09:38 IST" duration-ms="5677" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- logoutAfterAllCheckouts -->
       </class> <!-- Test.pkg.checkouttest -->
       <class name="Test.pkg.CartTest">
-        <test-method signature="testProceedToCheckout()[pri:0, instance:Test.pkg.CartTest@1ff4931d]" started-at="2026-12-01T15:04:03 IST" name="testProceedToCheckout" finished-at="2026-12-01T15:04:07 IST" duration-ms="4143" status="PASS">
+        <test-method signature="testProceedToCheckout()[pri:0, instance:Test.pkg.CartTest@1ff4931d]" started-at="2026-12-03T20:08:56 IST" name="testProceedToCheckout" finished-at="2026-12-03T20:09:01 IST" duration-ms="4173" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testProceedToCheckout -->
       </class> <!-- Test.pkg.CartTest -->
       <class name="Test.pkg.LoginTest">
-        <test-method is-config="true" signature="browser_launch()[pri:0, instance:Test.pkg.LoginTest@2a5c8d3f]" started-at="2026-12-01T15:02:16 IST" name="browser_launch" finished-at="2026-12-01T15:02:18 IST" duration-ms="2781" status="PASS">
+        <test-method is-config="true" signature="browser_launch()[pri:0, instance:Test.pkg.LoginTest@2a5c8d3f]" started-at="2026-12-03T20:07:18 IST" name="browser_launch" finished-at="2026-12-03T20:07:20 IST" duration-ms="2116" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- browser_launch -->
-        <test-method signature="testLogin(java.lang.String,java.lang.String)[pri:0, instance:Test.pkg.LoginTest@2a5c8d3f]" started-at="2026-12-01T15:02:20 IST" name="testLogin" data-provider="loginDataProvider" finished-at="2026-12-01T15:02:25 IST" duration-ms="5551" status="PASS">
+        <test-method signature="testLogin(java.lang.String,java.lang.String)[pri:0, instance:Test.pkg.LoginTest@2a5c8d3f]" started-at="2026-12-03T20:07:22 IST" name="testLogin" data-provider="loginDataProvider" finished-at="2026-12-03T20:07:26 IST" duration-ms="4864" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -209,7 +209,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testLogin -->
-        <test-method signature="testLogin(java.lang.String,java.lang.String)[pri:0, instance:Test.pkg.LoginTest@2a5c8d3f]" started-at="2026-12-01T15:02:25 IST" name="testLogin" data-provider="loginDataProvider" finished-at="2026-12-01T15:02:30 IST" duration-ms="4466" status="PASS">
+        <test-method signature="testLogin(java.lang.String,java.lang.String)[pri:0, instance:Test.pkg.LoginTest@2a5c8d3f]" started-at="2026-12-03T20:07:26 IST" name="testLogin" data-provider="loginDataProvider" finished-at="2026-12-03T20:07:31 IST" duration-ms="4411" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -225,7 +225,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testLogin -->
-        <test-method signature="testLogin(java.lang.String,java.lang.String)[pri:0, instance:Test.pkg.LoginTest@2a5c8d3f]" started-at="2026-12-01T15:02:30 IST" name="testLogin" data-provider="loginDataProvider" finished-at="2026-12-01T15:02:34 IST" duration-ms="4412" status="PASS">
+        <test-method signature="testLogin(java.lang.String,java.lang.String)[pri:0, instance:Test.pkg.LoginTest@2a5c8d3f]" started-at="2026-12-03T20:07:31 IST" name="testLogin" data-provider="loginDataProvider" finished-at="2026-12-03T20:07:35 IST" duration-ms="4394" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -241,7 +241,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testLogin -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:Test.pkg.LoginTest@2a5c8d3f]" started-at="2026-12-01T15:04:45 IST" name="teardown" finished-at="2026-12-01T15:04:45 IST" duration-ms="532" status="PASS">
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Test.pkg.LoginTest@2a5c8d3f]" started-at="2026-12-03T20:09:38 IST" name="teardown" finished-at="2026-12-03T20:09:39 IST" duration-ms="481" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- teardown -->

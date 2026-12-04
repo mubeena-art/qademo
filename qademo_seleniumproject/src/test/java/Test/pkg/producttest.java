@@ -17,12 +17,10 @@ public class producttest extends Baseclass {
 
         System.out.println("Starting Full Product Audit and Cart Test Execution...");
 
-        // കാറ്റലോഗ് പേജിലേക്ക് പോകുന്നു
         driver.get("https://qademo.com/catalog");
         wait.until(ExpectedConditions.urlContains("catalog"));
         Thread.sleep(3000);
 
-        // productpage ഒബ്ജക്റ്റ് ഉണ്ടാക്കി ഓഡിറ്റിംഗും കാർട്ട് ഫ്ലോയും റൺ ചെയ്യുന്നു
         pdtPage = new productpage(driver);
         pdtPage.auditAllProductsAndAddAvailableToCart();
 

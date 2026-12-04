@@ -3,7 +3,7 @@
 <suite name="E2E Automation Suite">
   <test name="Complete Test Flow">
     <classes>
-      <!-- <class name="Test.pkg.RegisterTest"/> -->
+      <class name="Test.pkg.RegisterTest"/>
       <class name="Test.pkg.LoginTest"/>
       <class name="Test.pkg.producttest"/>
       <class name="Test.pkg.CartTest"/>
